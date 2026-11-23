@@ -14,9 +14,19 @@ see is tuned.
 
 ## Install
 
-    cargo install heartburn
+macOS and Linux, with [Homebrew](https://brew.sh):
 
-This installs one command, `burn`.
+    brew install strangequery/tap/burn
+
+Windows, with winget:
+
+    winget install StrangeQuery.Burn
+
+Or download `burn` for your system from the [releases](https://github.com/StrangeQuery/heartburn/releases) and put it
+on your PATH. Each of these installs one command, `burn`.
+
+To build it from source instead, with Rust installed: `cargo build --release` in a clone; `burn` is in
+`target/release/`.
 
 ## Quick start
 
